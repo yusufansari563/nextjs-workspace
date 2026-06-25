@@ -1,0 +1,15 @@
+header {
+    background-color: #1e293b;
+    padding: 1rem;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer{
+    background-color: #1e293b;
+    padding: 1rem;
+    color: white;
+    text-align: center;
+}

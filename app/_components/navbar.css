@@ -1,0 +1,16 @@
+#group_links {
+  display: none;
+  position: absolute;
+  top: 60px;
+  &:hover #group_links {
+    display: block;
+  }
+}
+
+#auth_group {
+    padding: 18px 12px;
+  &:hover #group_links {
+    display: flex;
+    flex-direction: column;
+  }
+}

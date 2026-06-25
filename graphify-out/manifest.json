@@ -1,0 +1,217 @@
+{
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/(auth)/forgot-password/page.tsx": {
+    "mtime": 1780671026.0820491,
+    "ast_hash": "a13e32b2caf2f83cd127706d8112f2ee",
+    "semantic_hash": "a13e32b2caf2f83cd127706d8112f2ee"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/(auth)/layout.tsx": {
+    "mtime": 1780752652.514493,
+    "ast_hash": "4872aeea671e2608c7ffc96ef8612dda",
+    "semantic_hash": "4872aeea671e2608c7ffc96ef8612dda"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/(auth)/login/page.tsx": {
+    "mtime": 1780671414.3693206,
+    "ast_hash": "6b63676abef840950d70b28838e5a1ef",
+    "semantic_hash": "6b63676abef840950d70b28838e5a1ef"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/(auth)/register/page.tsx": {
+    "mtime": 1780671026.08023,
+    "ast_hash": "7f835779a26a9685a50eca4c50a212e3",
+    "semantic_hash": "7f835779a26a9685a50eca4c50a212e3"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/(auth)/template.tsx": {
+    "mtime": 1780909764.7293665,
+    "ast_hash": "0b3bdda18345269e9b99565e1b3f05db",
+    "semantic_hash": "0b3bdda18345269e9b99565e1b3f05db"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/_components/home-landing-client.tsx": {
+    "mtime": 1780664974.61983,
+    "ast_hash": "204cccea4f76c56af892a02b32e2fc5a",
+    "semantic_hash": "204cccea4f76c56af892a02b32e2fc5a"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/_components/site-navbar.tsx": {
+    "mtime": 1780754323.142735,
+    "ast_hash": "94d4f2666604d555f003e2c733f79fe0",
+    "semantic_hash": "94d4f2666604d555f003e2c733f79fe0"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/blog/[[...slug]]/error.tsx": {
+    "mtime": 1780911117.5548673,
+    "ast_hash": "68f2dcf60c6e9b40beebd6a5a7c9eee4",
+    "semantic_hash": "68f2dcf60c6e9b40beebd6a5a7c9eee4"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/blog/[[...slug]]/layout.tsx": {
+    "mtime": 1780911752.3198643,
+    "ast_hash": "5a87234e2eb66e4eea84d2765185074b",
+    "semantic_hash": "5a87234e2eb66e4eea84d2765185074b"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/blog/[[...slug]]/page.tsx": {
+    "mtime": 1780901340.8247185,
+    "ast_hash": "9366263d0a014d3aab8d83111c2067a0",
+    "semantic_hash": "9366263d0a014d3aab8d83111c2067a0"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/error.tsx": {
+    "mtime": 1780912034.652081,
+    "ast_hash": "652606f0c2b346589d197a7036a49243",
+    "semantic_hash": "652606f0c2b346589d197a7036a49243"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/layout.tsx": {
+    "mtime": 1780752652.514964,
+    "ast_hash": "0d41fdf8fac10606c0bd0a4a7ed91acd",
+    "semantic_hash": "0d41fdf8fac10606c0bd0a4a7ed91acd"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/lib/placeholder-data.ts": {
+    "mtime": 1780909797.8229663,
+    "ast_hash": "6d6aadbdda675ebf699b78b372562cd6",
+    "semantic_hash": "6d6aadbdda675ebf699b78b372562cd6"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/loading.tsx": {
+    "mtime": 1780753575.9415553,
+    "ast_hash": "07ec02bb630813fe3d94f2904121385d",
+    "semantic_hash": "07ec02bb630813fe3d94f2904121385d"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/not-found.tsx": {
+    "mtime": 1780663408.3435946,
+    "ast_hash": "a2f650601b290f49a620f73871a45d50",
+    "semantic_hash": "a2f650601b290f49a620f73871a45d50"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/page.tsx": {
+    "mtime": 1780752652.5144382,
+    "ast_hash": "53594a12a2c804e6ae9ae4d93530b5f9",
+    "semantic_hash": "53594a12a2c804e6ae9ae4d93530b5f9"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/[...slug]/page.tsx": {
+    "mtime": 1780663896.1321099,
+    "ast_hash": "0848fd3141230b2854259f42f2431c65",
+    "semantic_hash": "0848fd3141230b2854259f42f2431c65"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/__component/page.tsx": {
+    "mtime": 1780663573.0584383,
+    "ast_hash": "973b597da4b864895627e4dc843bd57e",
+    "semantic_hash": "973b597da4b864895627e4dc843bd57e"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/error.tsx": {
+    "mtime": 1780912230.1748111,
+    "ast_hash": "c7ad9cac841e647fc51d99ebe828ca1d",
+    "semantic_hash": "c7ad9cac841e647fc51d99ebe828ca1d"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/merchant/layout.tsx": {
+    "mtime": 1780912264.4303622,
+    "ast_hash": "b8e3ca5190bc571d8a9ff95bf6e9bca0",
+    "semantic_hash": "b8e3ca5190bc571d8a9ff95bf6e9bca0"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/merchant/loading.tsx": {
+    "mtime": 1780912294.392039,
+    "ast_hash": "07ec02bb630813fe3d94f2904121385d",
+    "semantic_hash": "07ec02bb630813fe3d94f2904121385d"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/merchant/page.tsx": {
+    "mtime": 1780911804.999482,
+    "ast_hash": "e180e16f1ff85f9f281c5d180d0a25ac",
+    "semantic_hash": "e180e16f1ff85f9f281c5d180d0a25ac"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/not-found.tsx": {
+    "mtime": 1780664024.2817962,
+    "ast_hash": "caa4b4989fae3cd2900a066080d12fd5",
+    "semantic_hash": "caa4b4989fae3cd2900a066080d12fd5"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/page.tsx": {
+    "mtime": 1780752535.867496,
+    "ast_hash": "3a2a311b0905411db9b689eb00c00ccc",
+    "semantic_hash": "3a2a311b0905411db9b689eb00c00ccc"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/payment/page.tsx": {
+    "mtime": 1780663524.6334949,
+    "ast_hash": "b457f9edacebd94a3bcb9f3584af6944",
+    "semantic_hash": "b457f9edacebd94a3bcb9f3584af6944"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/app/product/upi/page.tsx": {
+    "mtime": 1780663529.8750474,
+    "ast_hash": "a545bac0811a420aa77ab04382833352",
+    "semantic_hash": "a545bac0811a420aa77ab04382833352"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/eslint.config.mjs": {
+    "mtime": 1780660678.7851708,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/next.config.ts": {
+    "mtime": 1780660678.7847157,
+    "ast_hash": "9b77af189a21a7a64e4bd7a426f64176",
+    "semantic_hash": "9b77af189a21a7a64e4bd7a426f64176"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/package.json": {
+    "mtime": 1780660678.786975,
+    "ast_hash": "9c20d313356db74e4431dff32c00682c",
+    "semantic_hash": "9c20d313356db74e4431dff32c00682c"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/postcss.config.mjs": {
+    "mtime": 1780660678.7851694,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/tsconfig.json": {
+    "mtime": 1780660678.786616,
+    "ast_hash": "02fc19ad21338c2ab820a70136310db4",
+    "semantic_hash": "02fc19ad21338c2ab820a70136310db4"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/.github/agents/agentic-dashboard-orchestrator.agent.md": {
+    "mtime": 1780664668.3619165,
+    "ast_hash": "f06efd86b93e8ae7e20d62209c3ee87f",
+    "semantic_hash": "f06efd86b93e8ae7e20d62209c3ee87f"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/.github/prompts/map-learning-titles-to-pages.prompt.md": {
+    "mtime": 1780753285.118909,
+    "ast_hash": "354c722fcc2415cfe0f83bc20dd3c0d4",
+    "semantic_hash": "354c722fcc2415cfe0f83bc20dd3c0d4"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/AGENTS.md": {
+    "mtime": 1780661256.8857582,
+    "ast_hash": "9e09241799026ac05be315a2f0b50055",
+    "semantic_hash": "9e09241799026ac05be315a2f0b50055"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/CLAUDE.md": {
+    "mtime": 1780661256.8858669,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": "5c27369b226fcf2be8a6cfe52224e767"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/Learning.md": {
+    "mtime": 1780935044.40102,
+    "ast_hash": "f6b67be89a51e7b9361667c1f72fd749",
+    "semantic_hash": "f6b67be89a51e7b9361667c1f72fd749"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/README.md": {
+    "mtime": 1780660678.7844076,
+    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "semantic_hash": "f15aaa42d5d299d091b1171097ea56ad"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/pnpm-workspace.yaml": {
+    "mtime": 1780662961.7122662,
+    "ast_hash": "c3dd7262847d512cf502a50accad8a9e",
+    "semantic_hash": "c3dd7262847d512cf502a50accad8a9e"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/public/file.svg": {
+    "mtime": 1780660678.7855492,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/public/globe.svg": {
+    "mtime": 1780660678.784335,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/public/next.svg": {
+    "mtime": 1780660678.7857006,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/public/vercel.svg": {
+    "mtime": 1780660678.7858222,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "/Users/yusuf_ansari/Desktop/learning/nextjs-agentic-dashboard/public/window.svg": {
+    "mtime": 1780660678.7858062,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}
